@@ -1,0 +1,7 @@
+{
+  "replacements": [
+    {"block_id": 1, "new_source": "value = 2\nassert value == 2\n"}
+  ],
+  "rationale": "Correct the assignment while preserving the assertion.",
+  "citations": []
+}

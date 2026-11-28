@@ -1,0 +1,88 @@
+{
+  "versions": {
+    "v1.0": "7b94604d8aaf6085a25f5e8d38a59e8b029c0b5a",
+    "v2.0": "a80ccd26f0a9fcb018a3877d69fee685cee8c602"
+  },
+  "samples": [
+    {
+      "id": "holdout-01",
+      "tutorial": "holdout-01.md",
+      "change": "rename",
+      "sha256": "aa985de5c1e651c7f4af11c16f284870d8568b91192fb8f0295e55a1b333f592",
+      "exception": "ImportError",
+      "expected_symbol": "mini_pay_sdk.py::REFUND_ROUTE",
+      "expected_signature": "REFUND_ROUTE = 'wallet'",
+      "expected_line": 28
+    },
+    {
+      "id": "holdout-02",
+      "tutorial": "holdout-02.md",
+      "change": "integer-cents",
+      "sha256": "5ff74421eb8f410632eb11e8817fef29b6b39453be55aba39a441d208a0b5205",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::DEFAULT_REFUND_CENTS",
+      "expected_signature": "DEFAULT_REFUND_CENTS = 725",
+      "expected_line": 31
+    },
+    {
+      "id": "holdout-03",
+      "tutorial": "holdout-03.md",
+      "change": "seconds-to-ms",
+      "sha256": "7fdb4d04b675f1cf51cfa93681a3ed3a4b55bd5d29afac47098ae81f4e5f3b70",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::REFUND_TIMEOUT_MS",
+      "expected_signature": "REFUND_TIMEOUT_MS = 3000",
+      "expected_line": 34
+    },
+    {
+      "id": "holdout-04",
+      "tutorial": "holdout-04.md",
+      "change": "status-code",
+      "sha256": "720b8d77dbb4ba2266ffdaa998e32fc05f11a78c138787c254eae5be38a19340",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::REVERSAL_DONE",
+      "expected_signature": "REVERSAL_DONE = 'refunded'",
+      "expected_line": 37
+    },
+    {
+      "id": "holdout-05",
+      "tutorial": "holdout-05.md",
+      "change": "retry-default",
+      "sha256": "409cf1847350d331738a22d28f604c0802a10070c863e1e1c7db3a472682e158",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::REFUND_RETRY_COUNT",
+      "expected_signature": "REFUND_RETRY_COUNT = 1",
+      "expected_line": 40
+    },
+    {
+      "id": "holdout-06",
+      "tutorial": "holdout-06.md",
+      "change": "feature-toggle",
+      "sha256": "bf4d571fa82853c908be0446f96d96e1931074e71a02cd5132522363b2b4dc5c",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::REFUND_EMAIL_ENABLED",
+      "expected_signature": "REFUND_EMAIL_ENABLED = False",
+      "expected_line": 43
+    },
+    {
+      "id": "holdout-07",
+      "tutorial": "holdout-07.md",
+      "change": "batch-cap",
+      "sha256": "885aa79cb1a80aa931d4d92253411d74eb6b1eee914c41ffc46fb2e2a122ea1a",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::MAX_REFUND_BATCH",
+      "expected_signature": "MAX_REFUND_BATCH = 25",
+      "expected_line": 46
+    },
+    {
+      "id": "holdout-08",
+      "tutorial": "holdout-08.md",
+      "change": "sentinel",
+      "sha256": "54273df24dd0e8a10faec827865efc795ac1439fcbbdb178b97553db64607598",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::NO_REFUND_RECEIPT",
+      "expected_signature": "NO_REFUND_RECEIPT = None",
+      "expected_line": 49
+    }
+  ]
+}

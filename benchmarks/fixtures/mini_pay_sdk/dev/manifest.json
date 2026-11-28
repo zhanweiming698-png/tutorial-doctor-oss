@@ -1,0 +1,88 @@
+{
+  "versions": {
+    "v1.0": "7b94604d8aaf6085a25f5e8d38a59e8b029c0b5a",
+    "v2.0": "a80ccd26f0a9fcb018a3877d69fee685cee8c602"
+  },
+  "samples": [
+    {
+      "id": "dev-01",
+      "tutorial": "dev-01.md",
+      "change": "rename",
+      "sha256": "b2b799d622631e52a823f37f535e79b192ef031fa032407cdaf273193dabeb0d",
+      "exception": "ImportError",
+      "expected_symbol": "mini_pay_sdk.py::CHARGE_ROUTE",
+      "expected_signature": "CHARGE_ROUTE = 'card'",
+      "expected_line": 4
+    },
+    {
+      "id": "dev-02",
+      "tutorial": "dev-02.md",
+      "change": "integer-cents",
+      "sha256": "57c83a8cab600de5986e43a3d27734824694292bf19e7eaa1e42f82d6d732892",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::DEFAULT_CHARGE_CENTS",
+      "expected_signature": "DEFAULT_CHARGE_CENTS = 1250",
+      "expected_line": 7
+    },
+    {
+      "id": "dev-03",
+      "tutorial": "dev-03.md",
+      "change": "seconds-to-ms",
+      "sha256": "dfc491c65423e776abec11d68fa2e9add3f15cdacf67cb23c4815a42a5023ac8",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::CAPTURE_TIMEOUT_MS",
+      "expected_signature": "CAPTURE_TIMEOUT_MS = 5000",
+      "expected_line": 10
+    },
+    {
+      "id": "dev-04",
+      "tutorial": "dev-04.md",
+      "change": "status-code",
+      "sha256": "1277a984e57e0514d8ee18ae41efae5ec16dc482e731c88a798941841f9a040b",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::PAYMENT_PENDING",
+      "expected_signature": "PAYMENT_PENDING = 'processing'",
+      "expected_line": 13
+    },
+    {
+      "id": "dev-05",
+      "tutorial": "dev-05.md",
+      "change": "retry-default",
+      "sha256": "9b7864b3e73453cbbf279892fcf1c5422a24103aff4ed872732d4de2406e8f17",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::CHARGE_RETRY_COUNT",
+      "expected_signature": "CHARGE_RETRY_COUNT = 2",
+      "expected_line": 16
+    },
+    {
+      "id": "dev-06",
+      "tutorial": "dev-06.md",
+      "change": "feature-toggle",
+      "sha256": "fa36d1bc011d9aa99628ceeca2c932f5f2fa1984de7add6b39e55f5ab6a0084f",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::REQUIRE_CAPTURE_CONFIRMATION",
+      "expected_signature": "REQUIRE_CAPTURE_CONFIRMATION = True",
+      "expected_line": 19
+    },
+    {
+      "id": "dev-07",
+      "tutorial": "dev-07.md",
+      "change": "batch-cap",
+      "sha256": "d56d6fd3442f45f304a7aef689585c0278d91b6aa184221dbf123d58467d0531",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::MAX_CHARGE_BATCH",
+      "expected_signature": "MAX_CHARGE_BATCH = 40",
+      "expected_line": 22
+    },
+    {
+      "id": "dev-08",
+      "tutorial": "dev-08.md",
+      "change": "sentinel",
+      "sha256": "ebac2237bbc69e9163faaef069a31aeecba1bc43b2b973533a1c2c2cd5b52f16",
+      "exception": "AssertionError",
+      "expected_symbol": "mini_pay_sdk.py::NO_PAYMENT_REFERENCE",
+      "expected_signature": "NO_PAYMENT_REFERENCE = None",
+      "expected_line": 25
+    }
+  ]
+}

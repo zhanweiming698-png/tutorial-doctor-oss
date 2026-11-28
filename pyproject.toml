@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tutorial-doctor"
+version = "0.1.0"
+description = "Sandbox-verified Python tutorial maintenance"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "typer>=0.16,<1", "psutil>=7,<8", "markdown-it-py>=3,<5",
+  "rank-bm25>=0.2.2,<0.3", "pydantic>=2,<3", "docker>=7,<8",
+  "langgraph>=1,<2", "langgraph-checkpoint-sqlite>=3,<4",
+  "langchain-core>=1,<2", "langchain-openai>=1,<2",
+]
+
+[project.scripts]
+tutorial-doctor = "tutorial_doctor.cli:app"
+
+[project.urls]
+Repository = "https://github.com/zhanweiming698-png/tutorial-doctor-oss"
+Issues = "https://github.com/zhanweiming698-png/tutorial-doctor-oss/issues"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1", "mypy>=1.15,<2", "types-psutil>=7,<8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["docker: requires real Docker engine", "live_llm: requires explicit paid API access"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.uv]
+# SqliteSaver does not import sqlite-vec; vector search is outside this project.
+exclude-dependencies = ["sqlite-vec"]
